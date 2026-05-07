@@ -1,0 +1,13 @@
+/build/
+target/
+.settings/
+.classpath
+.project
+*.iml
+.idea/
+*.class
+*.jar
+*.war
+*.db
+.DS_Store
+Thumbs.db
